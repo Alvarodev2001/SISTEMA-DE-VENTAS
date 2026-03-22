@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Factura Pro</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="factura" id="factura">
+
+  <h1>Dulce Ruth</h1>
+  <p class="sub">Venta rápida</p>
+
+  <div class="fila">
+    <input type="text" id="cliente" placeholder="Cliente">
+    <select id="tipoPrecio" onchange="renderProductos()">
+      <option value="minorista">Minorista</option>
+      <option value="mayorista">Mayorista</option>
+    </select>
+  </div>
+
+  <table>
+    <thead>
+      <tr>
+        <th>Producto</th>
+        <th>Precio</th>
+        <th>Cant</th>
+        <th>Sub</th>
+      </tr>
+    </thead>
+    <tbody id="tablaProductos"></tbody>
+  </table>
+
+  <div class="total">
+    TOTAL: S/ <span id="total">0</span>
+  </div>
+
+  <div id="mensaje"></div>
+
+  <button onclick="finalizarVenta()">Finalizar Venta</button>
+  <button onclick="imprimir()">🧾 Imprimir</button>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
